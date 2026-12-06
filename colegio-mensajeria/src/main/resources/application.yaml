@@ -19,3 +19,7 @@ spring:
 
 server:
   port: 8082
+
+jwt:
+  secret: ClaveSuperSecretaColegioJesusDeNazaret2026SeguraParaHS256
+  expiration-ms: 86400000
